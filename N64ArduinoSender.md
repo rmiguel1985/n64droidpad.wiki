@@ -22,13 +22,13 @@ Software will catch commands from N64BluetoothServer and wait for last pressed b
 The console can send 4 types of different commands to GamePad. These are:
 
 * Identification
-<blockquote> When we turn the console on, this one sends the command of identification to which the connected commands (in our case the arduino) and these must answer. If not, the console will show us "NOT CONTROLLER"</blockquote>
+<blockquote> When we turn the console on, this one sends the identification command to GamePad (in our case the arduino) and it must answer. If not, the console will show us "NOT CONTROLLER"</blockquote>
 * State
-<blockquote> Console needs to know wich buttons are pressed and just asks for that. When the console asks us for the state we answer. Contrary to what many people can think, it is not the GamePad who sends information to the console, is the console who asks to GamePad for pressed buttons. So, we should deliver information through the arduino  when the console asks for it.</blockquote>
+<blockquote> Console needs to know wich buttons are pressed and just asks for that. When the console asks us for the state we answer. Contrary to what many people can think, it is not the GamePad who sends information to the console, is the console who asks to GamePad for pressed buttons. So, we should deliver information through the arduino when the console asks for it.</blockquote>
 * Reading
-<blockquote> As a close protocol is not very clear for what is this used. The firs impression is to manage the Ramble Pack (Vibration accesori)</blockquote>
+<blockquote> As a close protocol is not very clear for what is this used. The first impression is to manage the Ramble Pack </blockquote>
 * Writing 
-<blockquote>As a close protocol is not very clear for what is this used. The firs impression is to manage the Ramble Pack (Vibration accesori</blockquote>
+<blockquote>As a close protocol is not very clear for what is this used. The firs impression is to manage the Ramble Pack </blockquote>
 
 ## Arduino Protocol
 Arduino should send a 4 bytes packet with all information about pressed buttons. The two first express the state of the buttons and the two last ones the joystick position. For the case of the buttons, bit to 1 represents a pressed button and bit to 0  not pressed. With 2 Bytes we can represent 16 buttons and as the console has 14, so there are 2 excess bits. 
