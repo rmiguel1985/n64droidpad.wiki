@@ -1,7 +1,7 @@
 # Introduction #
 This Android App will send button clicked commands to N64BluetoothServer.
 
-<br><br>
+<br>
 <h1>Screens</h1>
 
 <h2>1.Main Screen</h2>
@@ -31,7 +31,7 @@ This Android App will send button clicked commands to N64BluetoothServer.
 </li><li>Vibration Options  -  Ref 2.5<br>
 <ul><li>4.1 Selectable Vibration Options - Ref 2.5.1</li></ul></li></ol>
 
-<br><br>
+<br>
 <h1>Features Reference</h1>
 
 <h2>1.Pad Screen</h2>
@@ -84,8 +84,9 @@ This Android App will send button clicked commands to N64BluetoothServer.
 </li></ul><blockquote>A floating option window will show these presets:<br>
 <ul><li>Soft<br>
 </li><li>Hard<br>
-</li><li>Medium<br>
-<br><br>
+</li><li>Medium<br></li>
+</li></ul></blockquote></blockquote>
+<br>
 <h1>Credits</h1>
-</li></ul></blockquote><ul><li><a href='http://code.google.com/p/mobile-anarchy-widgets/'>mobile-anarchy-widgets (For the amazing Joystick Widget)</a>
+<ul><li><a href='http://code.google.com/p/mobile-anarchy-widgets/'>mobile-anarchy-widgets (For the amazing Joystick Widget)</a>
 </li><li><a href='http://pencil.evolus.vn/'>Pencil (Software mockup builder)</a>
