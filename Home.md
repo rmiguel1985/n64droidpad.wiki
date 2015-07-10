@@ -7,7 +7,7 @@ to a real Nintendo64.
 
 Project will have three parts:
   * An Android app that will simulate N64 Pad N64DroidPad
-  * A Bluetooth Server, to communicate Android app with Arduino [N64BluetoothServer](N64BluetoothServer.md)
+  * A Bluetooth Server, to communicate Android app with Arduino
   * An Arduino app to send commands to N64 N64ArduinoSender
 
 # Credits #
