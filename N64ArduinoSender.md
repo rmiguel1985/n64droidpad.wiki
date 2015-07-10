@@ -2,7 +2,7 @@
 Software will catch commands from N64BluetoothServer and wait for last pressed buttons events requests from Nintendo64.
 
 # Schema #
-![https://n64droidpad.googlecode.com/svn/wiki/images/N64ArduinoSender/image00.png](https://n64droidpad.googlecode.com/svn/wiki/images/N64ArduinoSender/image00.png)
+[[images/arduino.png]]
 
 ## References ##
   1. N64 Signal port  -  Ref 1.2
