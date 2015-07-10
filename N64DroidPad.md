@@ -5,7 +5,7 @@ This Android App will send button clicked commands to N64BluetoothServer.
 <h1>Screens</h1>
 
 <h2>1.Main Screen</h2>
-<img src='https://n64droidpad.googlecode.com/svn/wiki/images/N64DroidPad/image01.png' />
+[[images/and1.png]]
 
 
 <h3>References</h3>
@@ -22,7 +22,7 @@ This Android App will send button clicked commands to N64BluetoothServer.
 
 <br>
 <h2>2.Options Screen</h2>
-<img src='https://n64droidpad.googlecode.com/svn/wiki/images/N64DroidPad/image00.png' />
+[[images/and2.png]]
 
 <h3>References</h3>
 <ol><li>Enable Vibration  -  Ref 2.1<br>
